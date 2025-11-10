@@ -78,7 +78,7 @@ app.Run();*/
 //
 // record Student(string Name, string Enrollment, string Department, string Email);
 
-/*-----------------------------SECOND APPROACH USING SWAGGER UI(ALL METHODS-----------------------------*/
+/*-----------------------------SECOND APPROACH USING SWAGGER UI(ALL METHODS)-----------------------------*/
 
 using Microsoft.AspNetCore.Mvc;
 
